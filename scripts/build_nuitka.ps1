@@ -24,7 +24,6 @@ Write-Host "==> Nuitka: DemoApp.exe (PyQt6, no console)..."
 & python @common `
     "--enable-plugin=pyqt6" `
     "--windows-console-mode=disable" `
-    "--include-data-dir=local_server=local_server" `
     --output-filename=DemoApp.exe `
     main.py
 

@@ -1,0 +1,13 @@
+{
+  "version": "1.1.0",
+  "files": [
+    {
+      "path": "DemoApp.exe",
+      "sha256": "0b9a06908d836bf283e693ef0434c6a67bfe0433bc62fbbea768679add154c06"
+    },
+    {
+      "path": "updater.exe",
+      "sha256": "f346db45b2f99d21a5a78e7e7b87f6cbc137baf1ca964c653b9722c414aed92c"
+    }
+  ]
+}
